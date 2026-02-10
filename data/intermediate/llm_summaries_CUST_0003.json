@@ -1,0 +1,22 @@
+{
+  "retention_strategy": [
+    "Proactively reach out to customer to understand reasons for churn risk and address concerns",
+    "Offer personalized training sessions to improve customer engagement and value perception",
+    "Provide exclusive access to new features or upgrades to re-engage customer"
+  ],
+  "expansion_strategy": [
+    "Identify key areas where customer can increase product usage and provide guidance on maximizing value",
+    "Offer tiered pricing plans or additional modules to encourage higher ARR",
+    "Highlight success stories and case studies to showcase the benefits of expanding product usage"
+  ],
+  "upsell_strategy": [
+    "Analyze customer usage data to identify opportunities for upselling premium features or services",
+    "Offer a discounted bundle package for upgrading to a higher tier",
+    "Provide a dedicated account manager to discuss upsell opportunities and benefits"
+  ],
+  "cross_sell_strategy": [
+    "Recommend complementary products or services that align with customer's industry and needs",
+    "Create a cross-sell promotion for bundling related products at a discounted rate",
+    "Host webinars or workshops showcasing the value of cross-selling additional solutions"
+  ]
+}

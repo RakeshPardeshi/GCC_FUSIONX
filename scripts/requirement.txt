@@ -1,0 +1,10 @@
+pandas>=1.3
+pyarrow
+openpyxl
+numpy
+scikit-learn
+xgboost
+lightgbm
+streamlit   # optional for dashboard
+langchain   # optional for Agentic AI orchestration
+openai      # optional for LLM summarization

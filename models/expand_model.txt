@@ -1,0 +1,160 @@
+tree
+version=v4
+num_class=1
+num_tree_per_iteration=1
+label_index=0
+max_feature_idx=43
+objective=binary sigmoid:1
+feature_names=arr_inr usage_last_week usage_mean_12w active_users_mean sessions_mean feature_core_mean feature_ai_mean weeks_reported tickets_last_week tickets_mean sla_breaches_mean avg_first_response_hrs_mean avg_resolution_hrs_mean csat_mean reopen_rate_mean invoices_count invoice_amount_sum invoice_amount_mean days_overdue_max billing_issues_count unpaid_count emails_mean meetings_mean calls_mean qbr_count estimated_risk_score days_to_renewal health_score_provisional log_arr renewal_months invoices_per_month segment_enc region_enc industry_enc customer_tier_enc health_score feature_adoption_analytics feature_adoption_automation feature_adoption_integrations feature_adoption_ai_assist adv_mean usage_per_user upsell_proxy_score cross_sell_proxy_score
+feature_infos=[201965.62:29620630] [0:100] [0.19365384615384615:95.064807692307696] [0.61538461538461542:1613.6538461538462] [3.7307692307692308:9765.6153846153848] [0.7327307692307693:0.91328846153846155] [0.23309615384615384:0.59555769230769229] none [0:14] [0.78846153846153844:9.3269230769230766] [0.038461538461538464:1.9038461538461537] [3.1949999999999998:11.059615384615386] [24.007307692307695:82.790384615384625] [2.0726923076923076:4.1026923076923074] [0.094076923076923086:0.29767307692307693] none [198035.01000000001:30284597.960000001] [16502.9175:2523716.4966666666] [0:39] [0:3] [0:2] [0.63461538461538458:3.9038461538461537] [0.23076923076923078:1.8076923076923077] [0.26923076923076922:1.8269230769230769] [0:12] [15.710000000000001:109.48999999999999] [-752:283] [24.444923076923079:59.961307692307699] [12.215857715203713:17.203981669750547] [-25.133333333333333:9.3666666666666671] none [0:2] [0:3] [0:6] [0:2] [19.023859508869904:85.840505643586823] none none none none none [2.3095238095238093:6.3895001571832761] [0:0.9999999997549005] [0.076350093109869649:0.9031657355679702]
+tree_sizes=354
+
+Tree=0
+num_leaves=2
+num_cat=0
+split_feature=1
+split_gain=17.0474
+threshold=90.615000000000023
+decision_type=2
+left_child=-1
+right_child=-2
+leaf_value=-5.9836009384984701 -4.1785870412568933
+leaf_weight=0.94182102475315332 0.05540123675018549
+leaf_count=340 20
+internal_value=-5.88332
+internal_weight=0.997222
+internal_count=360
+is_linear=0
+shrinkage=1
+
+
+end of trees
+
+feature_importances:
+usage_last_week=1
+
+parameters:
+[boosting: gbdt]
+[objective: binary]
+[metric: auc]
+[tree_learner: serial]
+[device_type: cpu]
+[data_sample_strategy: bagging]
+[data: ]
+[valid: ]
+[num_iterations: 200]
+[learning_rate: 0.1]
+[num_leaves: 31]
+[num_threads: 0]
+[seed: 42]
+[deterministic: 0]
+[force_col_wise: 0]
+[force_row_wise: 0]
+[histogram_pool_size: -1]
+[max_depth: -1]
+[min_data_in_leaf: 20]
+[min_sum_hessian_in_leaf: 0.001]
+[bagging_fraction: 1]
+[pos_bagging_fraction: 1]
+[neg_bagging_fraction: 1]
+[bagging_freq: 0]
+[bagging_seed: 400]
+[bagging_by_query: 0]
+[feature_fraction: 1]
+[feature_fraction_bynode: 1]
+[feature_fraction_seed: 30056]
+[extra_trees: 0]
+[extra_seed: 12879]
+[early_stopping_round: 0]
+[early_stopping_min_delta: 0]
+[first_metric_only: 0]
+[max_delta_step: 0]
+[lambda_l1: 0]
+[lambda_l2: 0]
+[linear_lambda: 0]
+[min_gain_to_split: 0]
+[drop_rate: 0.1]
+[max_drop: 50]
+[skip_drop: 0.5]
+[xgboost_dart_mode: 0]
+[uniform_drop: 0]
+[drop_seed: 17869]
+[top_rate: 0.2]
+[other_rate: 0.1]
+[min_data_per_group: 100]
+[max_cat_threshold: 32]
+[cat_l2: 10]
+[cat_smooth: 10]
+[max_cat_to_onehot: 4]
+[top_k: 20]
+[monotone_constraints: ]
+[monotone_constraints_method: basic]
+[monotone_penalty: 0]
+[feature_contri: ]
+[forcedsplits_filename: ]
+[refit_decay_rate: 0.9]
+[cegb_tradeoff: 1]
+[cegb_penalty_split: 0]
+[cegb_penalty_feature_lazy: ]
+[cegb_penalty_feature_coupled: ]
+[path_smooth: 0]
+[interaction_constraints: ]
+[verbosity: -1]
+[saved_feature_importance_type: 0]
+[use_quantized_grad: 0]
+[num_grad_quant_bins: 4]
+[quant_train_renew_leaf: 0]
+[stochastic_rounding: 1]
+[linear_tree: 0]
+[max_bin: 255]
+[max_bin_by_feature: ]
+[min_data_in_bin: 3]
+[bin_construct_sample_cnt: 200000]
+[data_random_seed: 175]
+[is_enable_sparse: 1]
+[enable_bundle: 1]
+[use_missing: 1]
+[zero_as_missing: 0]
+[feature_pre_filter: 1]
+[pre_partition: 0]
+[two_round: 0]
+[header: 0]
+[label_column: ]
+[weight_column: ]
+[group_column: ]
+[ignore_column: ]
+[categorical_feature: ]
+[forcedbins_filename: ]
+[precise_float_parser: 0]
+[parser_config_file: ]
+[objective_seed: 16083]
+[num_class: 1]
+[is_unbalance: 0]
+[scale_pos_weight: 1]
+[sigmoid: 1]
+[boost_from_average: 1]
+[reg_sqrt: 0]
+[alpha: 0.9]
+[fair_c: 1]
+[poisson_max_delta_step: 0.7]
+[tweedie_variance_power: 1.5]
+[lambdarank_truncation_level: 30]
+[lambdarank_norm: 1]
+[label_gain: ]
+[lambdarank_position_bias_regularization: 0]
+[eval_at: ]
+[multi_error_top_k: 1]
+[auc_mu_weights: ]
+[num_machines: 1]
+[local_listen_port: 12400]
+[time_out: 120]
+[machine_list_filename: ]
+[machines: ]
+[gpu_platform_id: -1]
+[gpu_device_id: -1]
+[gpu_use_dp: 0]
+[num_gpu: 1]
+
+end of parameters
+
+pandas_categorical:[]

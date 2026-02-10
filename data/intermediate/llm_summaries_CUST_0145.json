@@ -1,0 +1,23 @@
+{
+  "retention_strategy": [
+    "Immediate CSM outreach: schedule a technical review and voice-of-customer call within 7 days.",
+    "Offer short-term incentives or pilot for sticky features tied to business outcomes.",
+    "Resolve top support issues: prioritize P1/P2 tickets and commit to SLA improvements."
+  ],
+  "expansion_strategy": [
+    "Run an outcomes workshop to quantify additional seats or modules required to meet goals.",
+    "Create a pilot expansion with KPIs and a short-term pricing incentive.",
+    "Align executive sponsor to accelerate procurement and rollout."
+  ],
+  "upsell_strategy": [
+    "Identify power users and propose higher-tier plans with premium support.",
+    "Bundle high-value features into a promotional upgrade.",
+    "Leverage customer success stories to demonstrate expanded value."
+  ],
+  "cross_sell_strategy": [
+    "Propose integrations services to reduce manual work and surface integration ROI.",
+    "Run a discovery session to map complementary modules that fit customer workflows.",
+    "Offer implementation credits for first-time integration adopters."
+  ],
+  "note": "heuristic_fallback"
+}
